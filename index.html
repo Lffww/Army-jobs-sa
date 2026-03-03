@@ -9,12 +9,17 @@
 body { font-family: Arial, sans-serif; background-color: var(--bg); margin: 0; padding: 0; color: #333; text-align: center; }
 header { background-color: var(--primary); color: white; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
 .container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
-.card { background: white; border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-right: 8px solid #ccc; }
+/* تنسيق البطاقة كرابط قابل للضغط */
+.card { background: white; border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-right: 8px solid #ccc; text-decoration: none; color: inherit; transition: transform 0.2s; }
+.card:hover { transform: scale(1.02); background-color: #fcfcfc; }
+
 .card.open { border-right-color: var(--success); }
 .card.closed { border-right-color: var(--danger); }
+
 .status-dot { height: 15px; width: 15px; border-radius: 50%; }
 .bg-open { background-color: var(--success); }
 .bg-closed { background-color: var(--danger); }
+
 .product { background: linear-gradient(135deg, var(--primary), #2c5e3f); color: white; padding: 2rem; border-radius: 15px; margin-top: 2rem; }
 .btn { background-color: var(--accent); color: #1a472a; padding: 12px 30px; border-radius: 25px; font-weight: bold; text-decoration: none; display: inline-block; margin-top: 1rem; }
 footer { background: #eee; padding: 2rem; margin-top: 3rem; font-size: 0.9rem; }
@@ -23,23 +28,27 @@ footer { background: #eee; padding: 2rem; margin-top: 3rem; font-size: 0.9rem; }
 <body>
 <header>
 <h1>مواعيد تقديم الكليات العسكرية والأمنية</h1>
-<p>تحديث مباشر لعام 2026</p>
+<p>تحديث مباشر لعام 1446هـ / 2026م</p>
 </header>
 <div class="container">
-<div class="card open">
-<span>كلية الملك فهد الأمنية (متاح الآن)</span>
-<div class="status-dot bg-open"></div>
-</div>
-<div class="card closed">
+
+<a href="https://kfsc.edu.sa/" target="_blank" class="card closed">
+<span>كلية الملك فهد الأمنية (مغلق حالياً)</span>
+<div class="status-dot bg-closed"></div>
+</a>
+
+<a href="https://www.kkma.edu.sa/" target="_blank" class="card closed">
 <span>كلية الملك خالد العسكرية (مغلق)</span>
 <div class="status-dot bg-closed"></div>
-</div>
-<div class="card closed">
+</a>
+
+<a href="https://tajnid.mod.gov.sa/" target="_blank" class="card closed">
 <span>وزارة الدفاع - القبول الموحد (مغلق)</span>
 <div class="status-dot bg-closed"></div>
-</div>
+</a>
+
 <div class="product">
-<h3>هل تريد اجتياز المقابلة الشخصية؟ 🎯</h3>
+<h3>استعد للمقابلة الشخصية باحترافية! 🎯</h3>
 <p>احصل على دليل الـ 50 سؤالاً الأكثر تكراراً في الكليات العسكرية.</p>
 <a href="https://wa.me/966531346866" class="btn">اطلبه الآن عبر واتساب</a>
 </div>
