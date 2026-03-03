@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل تقديم الكليات العسكرية</title>
+    <style>
+        :root { --primary: #1a472a; --accent: #d4af37; --bg: #f4f7f6; --success: #28a745; --danger: #dc3545; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--bg); margin: 0; padding: 0; color: #333; }
+        header { background-color: var(--primary); color: white; padding: 2rem; text-align: center; }
+        .container { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+        .college-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+        .card { background: white; border-radius: 12px; padding: 1.5rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-right: 5px solid #ccc; }
+        .card.open { border-right-color: var(--success); }
+        .card.closed { border-right-color: var(--danger); }
+        .status-dot { height: 15px; width: 15px; border-radius: 50%; display: inline-block; margin-left: 10px; }
+        .bg-open { background-color: var(--success); box-shadow: 0 0 8px var(--success); }
+        .bg-closed { background-color: var(--danger); }
+        .product-section { background: linear-gradient(135deg, var(--primary), #2c5e3f); color: white; padding: 2rem; border-radius: 15px; text-align: center; margin-bottom: 3rem; }
+        .cta-button { background-color: var(--accent); color: #1a472a; padding: 12px 30px; border: none; border-radius: 25px; font-weight: bold; text-decoration: none; display: inline-block; margin-top: 1rem; }
+        footer { background-color: #f0f0f0; padding: 2rem; text-align: center; border-top: 1px solid #ddd; }
+        .contact-info a { color: var(--primary); text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>مواعيد تقديم الكليات العسكرية والأمنية</h1>
+    <p>دليلك الشامل لمتابعة القبول الموحد</p>
+</header>
+<div class="container">
+    <div class="college-grid">
+        <div class="card open">
+            <div><h3>كلية الملك فهد الأمنية</h3><p>حالة التقديم: <strong>متاح الآن</strong></p></div>
+            <span class="status-dot bg-open"></span>
+        </div>
+        <div class="card closed">
+            <div><h3>كلية الملك خالد العسكرية</h3><p>حالة التقديم: <strong>مغلق</strong></p></div>
+            <span class="status-dot bg-closed"></span>
+        </div>
+        <div class="card closed">
+            <div><h3>وزارة الدفاع</h3><p>حالة التقديم: <strong>مغلق</strong></p></div>
+            <span class="status-dot bg-closed"></span>
+        </div>
+    </div>
+    <div class="product-section">
+        <h2>استعد للمقابلة الشخصية باحترافية! 🎯</h2>
+        <p>احصل الآن على دليل الـ 50 سؤالاً الأكثر تكراراً في المقابلات العسكرية.</p>
+        <a href="https://wa.me/966531346866" class="cta-button">شراء الدليل عبر واتساب</a>
+    </div>
+</div>
+<footer>
+    <div class="contact-info">
+        <h3>تواصل معنا</h3>
+        <p>📧 <a href="mailto:Riyadh.acct@gmail.com">Riyadh.acct@gmail.com</a></p>
+        <p>📱 <a href="https://wa.me/966531346866">0531346866</a></p>
+    </div>
+</footer>
+</body>
+</html>
